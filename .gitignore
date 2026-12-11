@@ -1,0 +1,13 @@
+obj/
+snoopy
+snoopy.exe
+saves/*.txt
+.vscode/
+.idea/
+cmake-build-*/
+*.cbp
+*.layout
+*.depend
+bin/
+test_logique
+test_logique.exe

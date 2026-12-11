@@ -1,0 +1,22 @@
+BUT : recuperer les 4 oiseaux du niveau en moins de 120 secondes.
+
+- Vous avez 3 vies. Temps ecoule, balle ou bloc piege = une vie perdue
+  et le niveau recommence. Plus de vies = GAME OVER.
+- Snoopy se deplace d'une case a la fois avec W A S D ou les fleches.
+- La balle se deplace en diagonale, rebondit sur les bords et traverse
+  tous les blocs. Ne la touchez pas !
+
+LES BLOCS
+  cassable        : touche C pour casser le bloc devant Snoopy
+  poussable       : se pousse d'une case, une seule fois
+  poussable fleche: glisse jusqu'au premier obstacle, une seule fois
+  piege           : tue instantanement
+  invincible      : ni cassable, ni poussable
+  apparition      : apparait et disparait toutes les 2 secondes
+
+TOUCHES
+  W A S D ou fleches : deplacer   C : casser   P : pause / reprise
+  Shift+S : sauvegarder et revenir au menu   Echap : revenir au menu
+
+SCORE : temps restant x 100 a chaque niveau, additionne de niveau en niveau.
+A la fin de chaque niveau, le mot de passe du suivant est affiche.
